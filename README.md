@@ -4,6 +4,11 @@ A machine learning classification project that predicts the species of an Iris f
 
 The trained SVM model is integrated into a Streamlit web application where users can enter flower measurements and receive a predicted species along with probability estimates.
 
+## 🚀 Live Demo
+
+[Live App](https://first-data-science-project-npgvsby8sndtfuvavzd3n3.streamlit.app/)
+
+A machine learning classification project that predicts the species of an Iris flower based on its sepal and petal measurements.
 ---
 
 ## 📌 Project Overview
