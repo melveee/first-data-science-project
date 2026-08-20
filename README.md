@@ -1,0 +1,67 @@
+# 🌸 Iris Flower Species Predictor
+
+A machine learning classification project that predicts the species of an Iris flower based on its sepal and petal measurements.
+
+The trained SVM model is integrated into a Streamlit web application where users can enter flower measurements and receive a predicted species along with probability estimates.
+
+---
+
+## 📌 Project Overview
+
+The objective of this project is to build a complete machine learning classification workflow using the Iris dataset.
+
+The project covers:
+
+- Data understanding
+- Data preprocessing
+- Feature scaling
+- Model training
+- Model comparison
+- Hyperparameter tuning
+- Model evaluation
+- Error analysis
+- Feature influence analysis
+- Model serialization
+- Streamlit application developmen
+
+---
+
+## 📊 Dataset
+
+The project uses the Iris dataset containing measurements of three Iris species:
+
+- Setosa
+- Versicolor
+- Virginica
+
+### Features
+
+| Feature | Description |
+|---|---|
+| Sepal Length | Length of the sepal |
+| Sepal Width | Width of the sepal |
+| Petal Length | Length of the petal |
+| Petal Width | Width of the petal |
+
+### Target
+
+The target variable is the Iris flower species.
+
+---
+
+## 🤖 Machine Learning
+
+Several classification models were evaluated during the project.
+
+The final model selected was a:
+
+**Support Vector Machine (SVM)**
+
+Hyperparameter tuning was performed using `GridSearchCV`.
+
+### Best SVM Parameters
+
+```text
+C = 0.1
+kernel = linear
+gamma = scale
