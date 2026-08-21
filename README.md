@@ -70,3 +70,43 @@ Hyperparameter tuning was performed using `GridSearchCV`.
 C = 0.1
 kernel = linear
 gamma = scale
+
+## ▶️ How to Run Locally
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/melveee/first-data-science-project.git
+```
+
+### Step 2: Go to the project folder
+
+```bash
+cd first-data-science-project
+```
+
+### Step 3: Create a Conda environment
+
+```bash
+conda create -n iris-ds python=3.12
+```
+
+### Step 4: Activate the environment
+
+```bash
+conda activate iris-ds
+```
+
+### Step 5: Install the required libraries
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Step 6: Run the Streamlit application
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your browser.
